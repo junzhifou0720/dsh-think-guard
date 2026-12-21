@@ -9,7 +9,9 @@
  * 和界面同源，不需要额外的 RPC 通道。
  */
 window.__ModuleLoader__.load({
-  id: '@local/dsh-think-guard',
+  // 必须与 package.json 的 name 一致（client-modules 按包名找这个注册 id）。
+  // 2026-12-21：包名从 @local/dsh-think-guard 改成 dsh-think-guard，这里跟着改。
+  id: 'dsh-think-guard',
   factory(require) {
     const React = require('react')
     const h = React.createElement
