@@ -5,3 +5,7 @@ node_modules/
 Thumbs.db
 .idea/
 .vscode/
+
+# 本地备份（index.js.bak-* / client.js.bak-*）与 tokenizer（6MB，离线分析用，不进仓库）
+*.bak*
+tokenizer.json
